@@ -6,7 +6,7 @@ ZUBO_ALL_URL = "https://raw.githubusercontent.com/q1017673817/iptvz/refs/heads/m
 
 # 需提取的目标分组名称及其对应的新分类标签
 TARGET_GROUPS = [
-    ("河南电信-组播3", "•央视「1」,#genre#"),
+    ("河南电信-组播1", "•央视「1」,#genre#"),
     ("天津电信-组播1", "•央视「2」,#genre#"),
     ("云南电信-组播1", "•央视「3」,#genre#"),
 ]
